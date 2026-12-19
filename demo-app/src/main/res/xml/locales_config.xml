@@ -3,6 +3,7 @@
     <locale android:name="en" />
     <locale android:name="ja" />
     <locale android:name="pt-BR" />
+    <locale android:name="pt-PT" />
     <locale android:name="zh-Hans-CN" />
     <locale android:name="zh-Hant-HK" />
     <locale android:name="zh-Hant-MO" />
