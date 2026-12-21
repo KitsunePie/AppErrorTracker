@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uygulama Hata Demosu</string>
+    <string name="app_description">Bu uygulama yaygın istisna senaryolarını simüle eder.\nXposed modülünü etkinleştirdikten sonra istisnaların burada yakalanıp yakalanmadığını test edebilirsiniz.\nXposed modülünün çalıştığını doğrulamak için bu uygulamada elle istisna işleme kodu bulunmaz.</string>
+    <string name="throw_runtime">RuntimeException Fırlat</string>
+    <string name="throw_illegalstate">IllegalStateException Fırlat</string>
+    <string name="throw_nullpointer">NullPointerException Fırlat</string>
+    <string name="throw_exception">Exception Fırlat</string>
+    <string name="trigger_native_error">Yerel (Native) Hata Tetikle</string>
+    <string name="throw_separate_process_error">Ayrı İşlem İstisnası Fırlat</string>
+    <string name="throw_background_process_error">Arka Plan İşlemi İstisnası Fırlat</string>
+    <string name="exception_tests">İstisna Testleri</string>
+    <string name="anr_tests">ANR Testleri</string>
+    <string name="block_main_thread">15 Saniye Kilitle</string>
+    <string name="block_separate_process">15 Saniye Kilitle (Ayrı İşlem)</string>
+    <string name="block_main_thread_forever">Süresiz Kilitle</string>
+    <string name="block_separate_process_forever">Süresiz Kilitle (Ayrı İşlem)</string>
+    <string name="crashing_the_app">Uygulama çökmek üzere</string>
+    <string name="app_not_responding">Uygulama yanıt vermez hâle gelmek üzere</string>
+</resources>

@@ -18,6 +18,7 @@
 [English](README.md) |
 [Português (Brasil)](README-pt-BR.md) |
 [Português (Portugal)](README-pt-PT.md) |
+[Türkçe](README-tr-TR.md) |
 [简体中文](README-zh-CN.md) |
 [繁體中文 (香港)](README-zh-HK.md) |
 繁體中文 (澳門) |
