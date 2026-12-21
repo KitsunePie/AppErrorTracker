@@ -18,12 +18,12 @@
 [English](README.md) |
 [Português (Brasil)](README-pt-BR.md) |
 [Português (Portugal)](README-pt-PT.md) |
+[Türkçe](README-tr-TR.md) |
 简体中文 |
 [繁體中文 (香港)](README-zh-HK.md) |
 [繁體中文 (澳門)](README-zh-MO.md) |
 [繁體中文 (台灣)](README-zh-TW.md) |
-[日本語](README-ja-JP.md) |
-[Türkçe](README-tr-TR.md)
+[日本語](README-ja-JP.md)
 
 跟踪应用在系统中产生的异常。
 

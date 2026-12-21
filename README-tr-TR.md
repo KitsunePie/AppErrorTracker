@@ -1,4 +1,4 @@
-# App Error Tracker
+# Uygulama Hata Takipçisi
 
 [![GitHub license](https://img.shields.io/github/license/KitsunePie/AppErrorTracker?color=blue&style=flat-square)](https://github.com/KitsunePie/AppErrorTracker/blob/master/LICENSE)
 [![GitHub CI](https://img.shields.io/github/actions/workflow/status/KitsunePie/AppErrorTracker/commit_ci.yml?label=CI%20builds&style=flat-square)](https://github.com/KitsunePie/AppErrorTracker/actions/workflows/commit_ci.yml)
@@ -18,12 +18,12 @@
 [English](README.md) |
 [Português (Brasil)](README-pt-BR.md) |
 [Português (Portugal)](README-pt-PT.md) |
+Türkçe |
 [简体中文](README-zh-CN.md) |
 [繁體中文 (香港)](README-zh-HK.md) |
 [繁體中文 (澳門)](README-zh-MO.md) |
 [繁體中文 (台灣)](README-zh-TW.md) |
-[日本語](README-ja-JP.md) |
-Türkçe
+[日本語](README-ja-JP.md)
 
 Sistemdeki uygulama hatalarını takip edin.
 
@@ -37,7 +37,7 @@ sorunu hızla tespit etmek için bu modülü kullanabilirsiniz.
 Çökme günlükleri geliştiriciler için çok değerlidir. Geliştirici olmasanız bile, geliştiricilerin sorunları hızla çözebilmesi için onlara daha
 fazla istisna bilgisi sağlamak amacıyla bu modülü yükleyebilirsiniz.
 
-Etkinleştirildiğinde App Error Tracker sistem servislerine bağlanır. Varsayılan olarak, uygulama hatalarını sistemin yerel çökme işleme süreci
+Etkinleştirildiğinde Uygulama Hata Takipçisi sistem servislerine bağlanır. Varsayılan olarak, uygulama hatalarını sistemin yerel çökme işleme süreci
 aracılığıyla yakalar ve uygulama yapılandırma şablonlarına göre uyarılar gösterir.
 
 ## Uyumluluk Notları

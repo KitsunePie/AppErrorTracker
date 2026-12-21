@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">App Error Tracker</string>
+    <string name="app_name">Uygulama Hata Takipçisi</string>
     <string name="module_desc">Sistemdeki uygulama hatalarını takip eder (fankes@github)</string>
     <string name="app_info">Uygulama Bilgisi</string>
     <string name="reopen_app">Uygulamayı Tekrar Aç</string>
@@ -24,8 +24,8 @@
     <string name="aerr_notify_repeated_title">“%1$s” sürekli durduruluyor</string>
     <string name="crash_flood_muted_title">“%1$s” için hata uyarıları sessize alındı</string>
     <string name="crash_flood_muted_tip">Bu uygulama sık sık çöktü. Uyarılar 3 dakika boyunca tekrarlanmayacak. Yönetmek için dokunun.</string>
-    <string name="app_self_crash_title">App Error Tracker çöktü</string>
-    <string name="app_self_crash_content">App Error Tracker bir hatayla karşılaştı. Lütfen günlükleri kontrol edip geliştiriciye bildirin.</string>
+    <string name="app_self_crash_title">Uygulama Hata Takipçisi çöktü</string>
+    <string name="app_self_crash_content">Uygulama Hata Takipçisi bir hatayla karşılaştı. Lütfen günlükleri kontrol edip geliştiriciye bildirin.</string>
     <string name="mute_until_today_tip">“%1$s” hataları bugün %2$s saatine kadar sessize alındı</string>
     <string name="mute_until_tomorrow_tip">“%1$s” hataları yarın %2$s saatine kadar sessize alındı</string>
     <string name="mute_if_unlock_tip">“%1$s” hataları cihazın kilidi tekrar açılana kadar sessize alındı</string>

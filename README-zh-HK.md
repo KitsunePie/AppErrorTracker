@@ -18,12 +18,12 @@
 [English](README.md) |
 [Português (Brasil)](README-pt-BR.md) |
 [Português (Portugal)](README-pt-PT.md) |
+[Türkçe](README-tr-TR.md) |
 [简体中文](README-zh-CN.md) |
 繁體中文 (香港) |
 [繁體中文 (澳門)](README-zh-MO.md) |
 [繁體中文 (台灣)](README-zh-TW.md) |
-[日本語](README-ja-JP.md) |
-[Türkçe](README-tr-TR.md)
+[日本語](README-ja-JP.md)
 
 追蹤應用在系統中發生的異常。
 

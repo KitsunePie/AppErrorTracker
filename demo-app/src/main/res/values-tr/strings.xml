@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">App Error Demo</string>
+    <string name="app_name">Uygulama Hata Demosu</string>
     <string name="app_description">Bu uygulama yaygın istisna senaryolarını simüle eder.\nXposed modülünü etkinleştirdikten sonra istisnaların burada yakalanıp yakalanmadığını test edebilirsiniz.\nXposed modülünün çalıştığını doğrulamak için bu uygulamada elle istisna işleme kodu bulunmaz.</string>
     <string name="throw_runtime">RuntimeException Fırlat</string>
     <string name="throw_illegalstate">IllegalStateException Fırlat</string>
