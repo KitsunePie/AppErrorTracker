@@ -22,7 +22,8 @@
 [繁體中文 (香港)](README-zh-HK.md) |
 [繁體中文 (澳門)](README-zh-MO.md) |
 [繁體中文 (台灣)](README-zh-TW.md) |
-日本語
+日本語 |
+[Türkçe](README-tr-TR.md)
 
 システム内で発生したアプリのエラーを追跡します。
 

@@ -22,7 +22,8 @@
 繁體中文 (香港) |
 [繁體中文 (澳門)](README-zh-MO.md) |
 [繁體中文 (台灣)](README-zh-TW.md) |
-[日本語](README-ja-JP.md)
+[日本語](README-ja-JP.md) |
+[Türkçe](README-tr-TR.md)
 
 追蹤應用在系統中發生的異常。
 
