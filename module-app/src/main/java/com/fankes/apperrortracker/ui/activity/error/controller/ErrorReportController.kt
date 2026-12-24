@@ -55,6 +55,7 @@ import com.fankes.apperrortracker.ui.window.AppPopupMenu
 import com.fankes.apperrortracker.utils.factory.copyToClipboard
 import com.fankes.apperrortracker.utils.factory.currentUserId
 import com.fankes.apperrortracker.utils.factory.openSelfSetting
+import com.fankes.apperrortracker.utils.factory.setSelectablePrecomputedText
 import com.fankes.apperrortracker.utils.factory.showReportStorageNotice
 import com.fankes.apperrortracker.utils.factory.timedMuteText
 import com.fankes.apperrortracker.utils.factory.toast
@@ -358,7 +359,7 @@ class ErrorReportController(
                 content to PrecomputedTextCompat.create(preview, params)
             }
             if (requestId != stackRequestId) return@launch
-            TextViewCompat.setPrecomputedText(target, preview)
+            target.setSelectablePrecomputedText(preview)
             val previewLaidOut = CompletableDeferred<Unit>()
             binding.errorStackTraceContent.doOnPreDraw {
                 if (requestId == stackRequestId) {
@@ -376,7 +377,7 @@ class ErrorReportController(
                 PrecomputedTextCompat.create(content, params)
             }
             if (requestId != stackRequestId) return@launch
-            TextViewCompat.setPrecomputedText(target, text)
+            target.setSelectablePrecomputedText(text)
             printStackAction.bind {
                 YLog.error(msg = text.toString())
                 true
