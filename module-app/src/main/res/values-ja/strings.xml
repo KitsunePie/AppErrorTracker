@@ -50,6 +50,7 @@
     <string name="export_error_report_fail">エラーレポートのエクスポートに失敗</string>
     <string name="export">エクスポート</string>
     <string name="clear">クリア</string>
+    <string name="clear_all">すべてクリア</string>
     <string name="error_history">エラー履歴</string>
     <string name="history_optimizing">データを最適化中</string>
     <string name="history_optimizing_notice">データを最適化中です。お待ちください</string>
@@ -67,7 +68,8 @@
     <string name="more">もっと見る</string>
     <string name="notice">お知らせ</string>
     <string name="are_you_sure_delete_error_reports">これらのエラーレポートを削除しますか？</string>
-    <string name="all_error_reports_delete_success">すべてのエラーレポートを削除しました</string>
+    <string name="are_you_sure_clear_error_reports">すべてのエラーレポートを削除しますか？エラーレポートは直ちに削除され、元に戻せません。</string>
+    <string name="all_error_reports_delete_success">すべてのエラーレポートをクリアしました</string>
     <string name="error_reports_delete_success">選択したエラーレポートを削除しました</string>
     <string name="are_you_sure_export_error_reports">これらのエラーレポートをエクスポートしますか？圧縮処理に時間がかかる場合があります。</string>
     <string name="filter">このアプリのみ表示</string>

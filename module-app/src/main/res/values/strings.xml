@@ -49,6 +49,7 @@
     <string name="export_error_report_fail">Failed to export error report</string>
     <string name="export">Export</string>
     <string name="clear">Clear</string>
+    <string name="clear_all">Clear All</string>
     <string name="error_history">Error History</string>
     <string name="history_optimizing">Optimizing data</string>
     <string name="history_optimizing_notice">Data is being optimized. Please wait</string>
@@ -66,7 +67,8 @@
     <string name="more">More</string>
     <string name="notice">Notice</string>
     <string name="are_you_sure_delete_error_reports">Are you sure you want to delete these error reports?</string>
-    <string name="all_error_reports_delete_success">All error reports deleted</string>
+    <string name="are_you_sure_clear_error_reports">Are you sure you want to clear all error reports? The error reports will be deleted immediately and cannot be restored.</string>
+    <string name="all_error_reports_delete_success">All error reports cleared</string>
     <string name="error_reports_delete_success">Selected error reports deleted</string>
     <string name="are_you_sure_export_error_reports">Are you sure you want to export these error reports? The packaging process may take a while.</string>
     <string name="filter">Show Only This App</string>

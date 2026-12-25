@@ -50,6 +50,7 @@
     <string name="export_error_report_fail">Falha ao exportar relatório de erro</string>
     <string name="export">Exportar</string>
     <string name="clear">Limpar</string>
+    <string name="clear_all">Limpar tudo</string>
     <string name="error_history">Histórico de erros</string>
     <string name="history_optimizing">A otimizar dados</string>
     <string name="history_optimizing_notice">A otimizar dados. Aguarde</string>
@@ -67,7 +68,8 @@
     <string name="more">Mais</string>
     <string name="notice">Aviso</string>
     <string name="are_you_sure_delete_error_reports">Eliminar estes relatórios de erro?</string>
-    <string name="all_error_reports_delete_success">Todos os relatórios de erro eliminados</string>
+    <string name="are_you_sure_clear_error_reports">Limpar todos os relatórios de erro? Os relatórios serão eliminados imediatamente, sem possibilidade de restauro.</string>
+    <string name="all_error_reports_delete_success">Todos os relatórios de erro limpos</string>
     <string name="error_reports_delete_success">Relatórios de erro selecionados eliminados</string>
     <string name="are_you_sure_export_error_reports">Exportar estes relatórios de erro? O empacotamento pode demorar.</string>
     <string name="filter">Mostrar só esta aplicação</string>

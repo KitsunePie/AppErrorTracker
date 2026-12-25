@@ -50,6 +50,7 @@
     <string name="export_error_report_fail">Hata raporu dışa aktarılamadı</string>
     <string name="export">Dışa Aktar</string>
     <string name="clear">Temizle</string>
+    <string name="clear_all">Tümünü Temizle</string>
     <string name="error_history">Hata Geçmişi</string>
     <string name="history_optimizing">Veriler iyileştiriliyor</string>
     <string name="history_optimizing_notice">Veriler iyileştiriliyor. Lütfen bekleyin</string>
@@ -67,7 +68,8 @@
     <string name="more">Daha Fazla</string>
     <string name="notice">Bilgilendirme</string>
     <string name="are_you_sure_delete_error_reports">Bu hata raporlarını silmek istediğinizden emin misiniz?</string>
-    <string name="all_error_reports_delete_success">Tüm hata raporları silindi</string>
+    <string name="are_you_sure_clear_error_reports">Tüm hata raporlarını temizlemek istediğinizden emin misiniz? Hata raporları hemen silinecek ve geri yüklenemeyecektir.</string>
+    <string name="all_error_reports_delete_success">Tüm hata raporları temizlendi</string>
     <string name="error_reports_delete_success">Seçili hata raporları silindi</string>
     <string name="are_you_sure_export_error_reports">Bu hata raporlarını dışa aktarmak istediğinizden emin misiniz? Paketleme işlemi biraz zaman alabilir.</string>
     <string name="filter">Yalnızca Bu Uygulamayı Göster</string>

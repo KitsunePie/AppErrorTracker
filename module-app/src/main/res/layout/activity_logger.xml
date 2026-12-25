@@ -55,11 +55,11 @@
 
             <androidx.constraintlayout.utils.widget.ImageFilterView
                 android:id="@+id/clear_all_icon"
-                android:layout_width="21dp"
-                android:layout_height="21dp"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
                 android:layout_marginStart="15dp"
                 android:background="?android:attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_clear"
+                android:src="@drawable/ic_clear_all"
                 android:tint="@color/colorTextGray"
                 android:tooltipText="@string/clear"
                 android:visibility="gone" />

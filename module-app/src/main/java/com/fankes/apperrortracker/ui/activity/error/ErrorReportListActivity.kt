@@ -450,6 +450,7 @@ class ErrorReportListActivity : BaseActivity<ActivityErrorReportHistoryBinding>(
         history.filterIcon.setIntervalOnClickListener { if (it.isEnabled) showHistoryFilters() }
         history.clearFiltersButton.setOnClickListener { clearAppFilters() }
         filterSummary = FilterSummary(history.filterSummary, history.activeFiltersList) { history.filterIcon.performClick() }
+        history.clearAllIcon.setOnClickListener { showClearAllReportsDialog() }
         history.removeRecordsIcon.setOnClickListener { withSelectedFiles(::showDeleteReportsDialog) }
         history.exportRecordsIcon.setOnClickListener { withSelectedFiles(::showExportReportsDialog) }
         history.listView.apply {
@@ -1119,6 +1120,11 @@ class ErrorReportListActivity : BaseActivity<ActivityErrorReportHistoryBinding>(
 
     private fun updateSelectionViews() {
         if (isClosingForStorage) return
+        history.clearAllIcon.apply {
+            isVisible = !selection.isActive && totalReports > 0
+            isEnabled = !isSelectingScope && activeRefreshScrollToTop == null && submittedScrollToTop == null
+            imageAlpha = if (isEnabled) 255 else 128
+        }
         history.sortIcon.isVisible = !selection.isActive && (totalReports > 0 || isFiltering)
         history.multiSelectIcon.isVisible = totalRows > 0 || selection.isActive
         history.multiSelectIcon.imageTintList = ColorStateList.valueOf(
@@ -1324,6 +1330,10 @@ class ErrorReportListActivity : BaseActivity<ActivityErrorReportHistoryBinding>(
     }
 
     private fun setHistoryViewControlsEnabled(isEnabled: Boolean) {
+        history.clearAllIcon.apply {
+            this.isEnabled = isEnabled && !isSelectingScope
+            imageAlpha = if (this.isEnabled) 255 else 128
+        }
         history.groupModeIcon.isEnabled = isEnabled
         history.filterIcon.isEnabled = isEnabled
     }
@@ -1395,23 +1405,51 @@ class ErrorReportListActivity : BaseActivity<ActivityErrorReportHistoryBinding>(
         return listOf(if (errors.type == AppErrorType.ANR) errors.anrReason else errors.throwLocation, versionText).filter { it.isNotBlank() }.joinToString(" · ")
     }
 
+    private fun showClearAllReportsDialog() {
+        if (selection.isActive || isSelectingScope || totalReports == 0 || pendingIssueRestore != null ||
+            activeRefreshScrollToTop != null || submittedScrollToTop != null) return
+        isSelectingScope = true
+        val operation = ++selectionScopeId
+        updateSelectionViews()
+        fetchSelectionScope(ReportHistoryBean(), pageRevision, operation) { result ->
+            if (isDestroyed || isClosingForStorage || operation != selectionScopeId) return@fetchSelectionScope
+            cancelSelectionOperation()
+            updateSelectionViews()
+            val reports = result.value ?: return@fetchSelectionScope showStorageFailure(result.status)
+            if (reports.isNotEmpty()) {
+                val fileNames = reports.map { it.fileName }
+                showDialog {
+                    title = getString(R.string.notice)
+                    msg = getString(R.string.are_you_sure_clear_error_reports)
+                    confirmButton {
+                        FrameworkTool.clearAppErrorReportsData(context, fileNames) {
+                            onReportsRemoved(it.status, it.value == true)
+                        }
+                    }
+                    cancelButton()
+                }
+            }
+        }
+    }
+
     private fun showDeleteReportsDialog(fileNames: List<String>) = showDialog {
         title = resources.getQuantityString(R.plurals.delete_records, fileNames.size, fileNames.size)
         msg = getString(R.string.are_you_sure_delete_error_reports)
         confirmButton {
-            fun onReportsRemoved(status: ReportStorageResult.Status, isAllReportsDeleted: Boolean = false) {
-                if (status != ReportStorageResult.Status.READY) return showStorageFailure(status)
-                selection.clear()
-                notifySelectionChanged()
-                refreshData()
-                val message = if (isAllReportsDeleted) R.string.all_error_reports_delete_success else R.string.error_reports_delete_success
-                toast(getString(message))
-            }
             if (fileNames.size == totalReports) FrameworkTool.clearAppErrorReportsData(context, fileNames) {
                 onReportsRemoved(it.status, it.value == true)
             } else FrameworkTool.removeAppErrorReportsData(context, fileNames) { onReportsRemoved(it.status) }
         }
         cancelButton()
+    }
+
+    private fun onReportsRemoved(status: ReportStorageResult.Status, isAllReportsDeleted: Boolean = false) {
+        if (status != ReportStorageResult.Status.READY) return showStorageFailure(status)
+        selection.clear()
+        notifySelectionChanged()
+        refreshData()
+        val message = if (isAllReportsDeleted) R.string.all_error_reports_delete_success else R.string.error_reports_delete_success
+        toast(getString(message))
     }
 
     private fun showExportReportsDialog(fileNames: List<String>) {

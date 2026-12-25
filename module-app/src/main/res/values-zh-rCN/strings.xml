@@ -50,6 +50,7 @@
     <string name="export_error_report_fail">导出错误报告失败</string>
     <string name="export">导出</string>
     <string name="clear">清空</string>
+    <string name="clear_all">全部清空</string>
     <string name="error_history">异常历史</string>
     <string name="history_optimizing">正在优化数据</string>
     <string name="history_optimizing_notice">正在进行数据优化，请稍候</string>
@@ -68,7 +69,8 @@
     <string name="notice">提示</string>
     <string name="warning">警告</string>
     <string name="are_you_sure_delete_error_reports">你确定要删除这些错误报告吗？</string>
-    <string name="all_error_reports_delete_success">已删除全部错误报告</string>
+    <string name="are_you_sure_clear_error_reports">你确定要清空全部错误报告吗？错误报告将被立即删除且无法恢复。</string>
+    <string name="all_error_reports_delete_success">已清空全部错误报告</string>
     <string name="error_reports_delete_success">已删除选中的错误报告</string>
     <string name="are_you_sure_export_error_reports">你确定要导出这些错误报告吗？打包过程可能会花费一点时间。</string>
     <string name="filter">只看此应用</string>
